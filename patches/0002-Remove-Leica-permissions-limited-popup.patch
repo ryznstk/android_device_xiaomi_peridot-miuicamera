@@ -1,26 +1,27 @@
-From f194d1ea85a96dcf99bd952933a8be04bf64d296 Mon Sep 17 00:00:00 2001
-From: AdarshGrewal <adarshgrewal@gmail.com>
-Date: Wed, 3 Jun 2026 14:00:15 +0530
+From 4e0583ef51b17eaddb63da39f2260ce74c1c0c8b Mon Sep 17 00:00:00 2001
+From: Antigravity <antigravity@local>
+Date: Sun, 27 Dec 2026 02:09:57 +0000
 Subject: [PATCH 2/7] Remove Leica permissions limited popup
 
 ---
- smali/com/android/camera/ActivityBase$c.smali | 3 ---
- 1 file changed, 3 deletions(-)
+ smali/com/android/camera/a$c.smali | 4 ----
+ 1 file changed, 4 deletions(-)
 
-diff --git a/smali/com/android/camera/ActivityBase$c.smali b/smali/com/android/camera/ActivityBase$c.smali
-index 71436189..36618e24 100644
---- a/smali/com/android/camera/ActivityBase$c.smali
-+++ b/smali/com/android/camera/ActivityBase$c.smali
-@@ -79,9 +79,6 @@
+diff --git a/smali/com/android/camera/a$c.smali b/smali/com/android/camera/a$c.smali
+index c2ab07e7..52802e6f 100644
+--- a/smali/com/android/camera/a$c.smali
++++ b/smali/com/android/camera/a$c.smali
+@@ -77,10 +77,6 @@
      goto/16 :goto_1
  
      :pswitch_1
--    const p1, 0x7f140af4
+-    const v0, 0x7f140cf1
 -
--    invoke-static {p0, p1, v6}, LA/e4;->c(Landroid/content/Context;IZ)V
+-    invoke-static {v2, v0}, LM1/z2;->g(Landroid/app/Activity;I)V
+-
+     return-void
  
-     goto/16 :goto_1
- 
+     :pswitch_2
 -- 
-2.54.0
+2.56.1
 
